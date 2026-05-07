@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Muzium Kota Kayang</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <nav>
+        <a href="#home">Homepage</a>
+        <a href="#intro">Introduction</a>
+        <a href="#job">Job Role</a>
+    </nav>
+
+</header>
+
+<section id="home">
+
+    <h1>MUSEUM KOTA KAYANG</h1>
+
+    <div class="banner">
+        <img src="museum.jpg" alt="Muzium Kota Kayang">
+    </div>
+
+</section>
+
+<section id="intro">
+
+    <h1>Introduction</h1>
+
+    <img src="cikyah.jpg" alt="Cik Yah" class="section-image">
+
+    <p>
+        My name is Roziyah Binti Shaari (Kak Yah).<br>
+        I am 58 years old and originally from Kedah.<br>
+        I am a security guard at the famous museum in Perlis,<br>
+        the Kota Kayang Museum. I have been working here for 8 years.<br><br>
+
+        This job is very meaningful to me because it helps<br>
+        me fill my free time and increase my income.<br>
+        Every day, I gain new experiences while working here.<br><br>
+
+        This opportunity also helps me increase my knowledge<br>
+        about history, which is now increasingly forgotten<br>
+        by the younger generation.
+    </p>
+
+</section>
+
+<section id="job">
+
+    <h1>Job Role</h1>
+
+    <p>
+        My working hours are from 8 AM to 8 PM.<br><br>
+
+        My responsibilities include monitoring safety,<br>
+        protecting the museum, and helping visitors.<br><br>
+
+        I am also a punctual, responsible, and trustworthy person.<br>
+        I always ensure the safety of visitors and remain friendly<br>
+        with the people around me.<br><br>
+
+        That is all about my role here as a security guard.
+    </p>
+
+</section>
+
+</body>
+
+</html>
